@@ -12,6 +12,6 @@ deployment:
       cpu: "75m"
       memory: "128Mi"
 hpa:
-  minReplicas: 1
-  maxReplicas: 10
-  avgCPU: 80
+  minReplicas: "1"
+  maxReplicas: "10"
+  avgCPU: "80"
