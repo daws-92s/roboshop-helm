@@ -16,7 +16,7 @@ metadata:
     component: catalogue
     tier: backend
 spec:
-  replicas: "{{ .Values.deployment.replicas }}"
+  replicas: {{ .Values.deployment.replicas }}
   selector:
     matchLabels:
       project: roboshop
@@ -94,12 +94,12 @@ spec:
     apiVersion: apps/v1
     kind: Deployment
     name: catalogue
-  minReplicas: "{{ .Values.hpa.minReplicas }}"
-  maxReplicas: "{{ .Values.hpa.maxReplicas }}"
+  minReplicas: {{ .Values.hpa.minReplicas }}
+  maxReplicas: {{ .Values.hpa.maxReplicas }}
   metrics:
   - type: Resource
     resource:
       name: cpu
       target:
         type: Utilization
-        averageUtilization: "{{ .Values.hpa.avgCPU }}"
+        averageUtilization: {{ .Values.hpa.avgCPU }}

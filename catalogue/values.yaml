@@ -1,7 +1,7 @@
 configmap:
   mongoUrl: mongodb://mongodb:27017/catalogue
 deployment:
-  replicas: "2"
+  replicas: 2
   imageURL: joindevops/catalogue
   imageVersion: 1.0.0
   resources:
